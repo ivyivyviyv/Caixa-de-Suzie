@@ -1,0 +1,87 @@
+body {
+  background-color: #0d0d0d;
+  font-family: 'Courier New', Courier, monospace;
+  color: #e8e0d0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-image: url('https://i.imgur.com/azxC05V.png');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.box {
+  border: 2px solid #b48b5c;
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(180, 139, 92, 0.3);
+  background-color: rgba(30, 20, 10, 0.6);
+}
+
+.box h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  background-color: rgba(40, 25, 15, 0.5);
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #a86c3c;
+  color: #fff4e0;
+}
+
+.box p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #ddd0c0;
+  background-color: rgba(40, 25, 15, 0.4);
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.disks {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+select {
+  font-size: 22px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #b48b5c;
+  background-color: #2e1b0f;
+  color: #ffddaa;
+  text-shadow: 0 0 2px #ffddaa;
+  box-shadow: 0 0 5px rgba(255, 221, 170, 0.1);
+}
+
+button {
+  padding: 8px 20px;
+  font-size: 16px;
+  background-color: #a86c3c;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #8f5525;
+}
+
+.result {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #d4bfa7;
+  text-shadow: 0 0 4px #d4bfa7;
+  background-color: rgba(40, 25, 15, 0.3);
+  padding: 4px;
+  border-radius: 4px;
+}
